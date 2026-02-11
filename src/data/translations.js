@@ -1,12 +1,12 @@
 export const translations = {
     en: {
         seo: {
-            title: "ZeInacioCB   | Software Engineer Portfolio",
-            description: "Portfolio of ZeInacioCB, a Software Engineer specializing in scalable, high-performance, and SEO-driven web applications.",
-            keywords: "Software Engineer, Frontend Engineer, React, NextJS, JavaScript, Portfolio, ZeInacioCB"
+            title: "Zé Inácio Castelo Branco | ZeInacioCB | Software Engineer Portfolio",
+            description: "Portfolio of Zé Inácio Castelo Branco (ZeInacioCB), a Software Engineer specializing in scalable, high-performance, and SEO-driven web applications.",
+            keywords: "Software Engineer, Frontend Engineer, React, NextJS, JavaScript, Portfolio, Zé Inácio Castelo Branco"
         },
         header: {
-            name: "ZeInacioCB",
+            name: "Zé Inácio Castelo Branco",
             title: "Software Engineer",
             description: "Driven to build scalable, high-performance, and SEO-driven web applications. Currently deepening my Backend Engineering skills.",
             socials: [
@@ -119,12 +119,12 @@ export const translations = {
     },
     pt: {
         seo: {
-            title: "ZeInacioCB | Portfólio de Software Engineer",
-            description: "Portfólio de ZeInacioCB, Software Engineer especializado em aplicações web escaláveis, de alta performance e otimizadas para SEO.",
-            keywords: "Software Engineer, Frontend Engineer, React, NextJS, JavaScript, Portfólio, ZeInacioCB"
+            title: "Zé Inácio Castelo Branco | ZeInacioCB | Portfólio de Software Engineer",
+            description: "Portfólio de Zé Inácio Castelo Branco (ZeInacioCB), Software Engineer especializado em aplicações web escaláveis, de alta performance e otimizadas para SEO.",
+            keywords: "Software Engineer, Frontend Engineer, React, NextJS, JavaScript, Portfólio, Zé Inácio Castelo Branco"
         },
         header: {
-            name: "ZeInacioCB",
+            name: "Zé Inácio Castelo Branco",
             title: "Software Engineer",
             description: "Dedicado a construir produtos e experiências digitais acessíveis e inclusivas para a web. Actualmente interessado em aprofundar as minhas skills de Backend Engineering.",
             socials: [
@@ -236,12 +236,12 @@ export const translations = {
     },
     es: {
         seo: {
-            title: "ZeInacioCB | Portafolio de Software Engineer",
-            description: "Portafolio de ZeInacioCB, Software Engineer especializado en aplicaciones web escalables, de alto rendimiento y optimizadas para SEO.",
-            keywords: "Software Engineer, Frontend Engineer, React, NextJS, JavaScript, Portafolio, ZeInacioCB"
+            title: "Zé Inácio Castelo Branco | ZeInacioCB | Portafolio de Software Engineer",
+            description: "Portafolio de Zé Inácio Castelo Branco (ZeInacioCB), Software Engineer especializado en aplicaciones web escalables, de alto rendimiento y optimizadas para SEO.",
+            keywords: "Software Engineer, Frontend Engineer, React, NextJS, JavaScript, Portafolio, Zé Inácio Castelo Branco"
         },
         header: {
-            name: "ZeInacioCB",
+            name: "Zé Inácio Castelo Branco",
             title: "Software Engineer",
             description: "Construyo productos y experiencias digitales accesibles e inclusivas para la web. Actualmente me dedico a aprofundar mis skills de Backend Engineering.",
             socials: [
