@@ -50,7 +50,7 @@ function LanguageSwitcher() {
             {/* Trigger Button */}
             <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="flex w-full sm:w-auto items-center justify-between sm:justify-start gap-2 px-3 py-2 sm:py-1.5 text-xs font-bold uppercase tracking-widest text-text-main transition-colors hover:text-primary focus:outline-none bg-surface rounded-md border border-border cursor-pointer"
+                className="flex w-full sm:w-auto items-center justify-between sm:justify-start gap-2 px-3 py-2 sm:py-1.5 text-xs font-mono font-medium uppercase tracking-[0.04em] text-text-main transition-colors hover:text-primary focus:outline-none bg-surface rounded-md border border-border cursor-pointer"
                 aria-haspopup="listbox"
                 aria-expanded={isOpen}
             >
@@ -80,7 +80,7 @@ function LanguageSwitcher() {
                                 <button
                                     key={lang.code}
                                     onClick={() => handleSelect(lang.code)}
-                                    className={`block w-full px-4 py-2 text-left text-xs font-bold uppercase tracking-widest transition-colors hover:bg-surface-hover cursor-pointer ${language === lang.code ? 'text-primary' : 'text-text-main'
+                                    className={`block w-full px-4 py-2 text-left text-xs font-mono font-medium uppercase tracking-[0.04em] transition-colors hover:bg-surface-hover cursor-pointer ${language === lang.code ? 'text-primary' : 'text-text-main'
                                         }`}
                                 >
                                     {lang.label}
@@ -98,7 +98,7 @@ function LanguageSwitcher() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
-                        className="fixed inset-0 z-[100] flex items-end justify-center bg-black/40 backdrop-blur-[2px]"
+                        className="fixed inset-0 z-[100] flex items-end justify-center bg-scrim backdrop-blur-[2px]"
                         onClick={() => setIsOpen(false)}
                     >
                         {/* Drawer Content */}
@@ -121,7 +121,7 @@ function LanguageSwitcher() {
                             {/* Drawer Handle */}
                             <div className="mx-auto mb-6 h-1.5 w-12 rounded-full bg-border active:bg-text-muted transition-colors" />
 
-                            <h3 className="mb-6 text-center text-xs font-bold uppercase tracking-widest text-text-muted">
+                            <h3 className="mb-6 text-center text-xs font-mono font-medium uppercase tracking-[0.04em] text-text-muted">
                                 Select Language
                             </h3>
 
@@ -130,7 +130,7 @@ function LanguageSwitcher() {
                                     <button
                                         key={lang.code}
                                         onClick={() => handleSelect(lang.code)}
-                                        className={`flex w-full items-center justify-between rounded-2xl px-5 py-5 text-sm font-bold uppercase tracking-widest transition-colors active:bg-surface-hover border ${language === lang.code
+                                        className={`flex w-full items-center justify-between rounded-2xl px-5 py-5 text-sm font-mono font-medium uppercase tracking-[0.04em] transition-colors active:bg-surface-hover border ${language === lang.code
                                             ? 'bg-primary/10 text-primary border-primary/30'
                                             : 'text-secondary bg-surface border-transparent'
                                             }`}
@@ -146,7 +146,7 @@ function LanguageSwitcher() {
 
                                 <button
                                     onClick={() => setIsOpen(false)}
-                                    className="mt-4 w-full rounded-xl px-4 py-4 text-xs font-bold uppercase tracking-widest text-text-muted transition-colors active:text-text-main"
+                                    className="mt-4 w-full rounded-xl px-4 py-4 text-xs font-mono font-medium uppercase tracking-[0.04em] text-text-muted transition-colors active:text-text-main"
                                 >
                                     Cancel
                                 </button>

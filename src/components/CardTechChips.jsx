@@ -2,12 +2,12 @@ function CardTechChips({ tech }) {
     if (!tech || tech.length === 0) return null;
 
     return (
-        <ul className="mt-2 flex flex-wrap" aria-label="Technologies used">
+        <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Technologies used">
             {tech.map((skill) => (
-                <li key={skill} className="mr-1.5 mt-2">
-                    <div className="flex items-center rounded-full bg-primary/10 px-3 py-1 text-xs font-medium leading-5 text-primary">
+                <li key={skill}>
+                    <span className="flex items-center rounded border border-primary/25 bg-primary/5 px-2 py-0.5 font-mono text-xs leading-5 text-primary transition-colors group-hover:border-primary/50">
                         {skill}
-                    </div>
+                    </span>
                 </li>
             ))}
         </ul>

@@ -11,7 +11,9 @@ export const translations = {
             description: "Driven to build scalable, high-performance, and SEO-driven web applications. Currently deepening my Backend Engineering skills.",
             socials: [
                 { id: 'github', url: 'https://github.com/ZeInacioCB' },
-                { id: 'linkedin', url: 'https://www.linkedin.com/in/jose-inacio-castelo-branco/' }
+                { id: 'linkedin', url: 'https://www.linkedin.com/in/jose-inacio-castelo-branco/' },
+                { id: 'instagram', url: 'https://instagram.com/zeinaciocb' },
+                { id: 'email', url: 'mailto:zeinaciocb@gmail.com' }
             ]
         },
         nav: {
@@ -23,17 +25,32 @@ export const translations = {
             paragraphs: [
                 "I’m a Software Engineer and Frontend Engineer with 3+ years of experience building fast, scalable, and SEO-friendly web applications. My work focuses on turning ideas into clean, reliable, and maintainable products, with strong attention to performance, user experience, and long-term scalability.",
                 "With a background in Industrial Engineering, I approach software development with a practical, structured mindset. I care about efficiency, clarity, and building solutions that hold up over time, whether that means improving an existing platform or shipping new features.",
-                "At <a href='https://oddsscannergroup.com' target='_blank' rel='noopener noreferrer'>OddsScanner Group</a>, I work on large-scale production platforms such as <a href='https://oddsscanner.com' target='_blank' rel='noopener noreferrer'>oddsscanner.com</a>, where I helped rebuild and modernise core products using React, NextJS, and TailwindCSS. My contributions often focus on performance optimisation, Core Web Vitals, accessibility, and responsive, cross-platform interfaces for high-traffic websites.",
-                "As a freelancer, I support teams with frontend development, React and NextJS builds, performance and SEO improvements, and scalable UI systems. I also work with PHP, SQL/MySQL, and WordPress, and I’m comfortable jumping into existing codebases, collaborating remotely, and owning features end to end.",
+                "Today, as a freelancer, I support teams with frontend development, React and NextJS builds, performance and SEO improvements, and scalable UI systems. I also work with PHP, SQL/MySQL, and WordPress, and I’m comfortable jumping into existing codebases, collaborating remotely, and owning features end to end.",
+                "Previously, at <a href='https://oddsscannergroup.com' target='_blank' rel='noopener noreferrer'>OddsScanner Group</a> (until March 2026), I worked on large-scale production platforms such as <a href='https://oddsscanner.com' target='_blank' rel='noopener noreferrer'>oddsscanner.com</a>, where I helped rebuild and modernise core products using React, NextJS, and TailwindCSS. My contributions often focused on performance optimisation, Core Web Vitals, accessibility, and responsive, cross-platform interfaces for high-traffic websites.",
             ]
         },
         experience: [
             {
-                dates: '01/2025 — Present',
+                dates: '01/2023 — Present',
+                title: 'Software Developer',
+                company: 'Freelancer',
+                link: null,
+                description: 'Collaborating with clients to design and build responsive, performance-focused web applications and features, working across the stack from frontend implementation to backend integrations.',
+                achievements: [
+                    'Developed a backend feature using PHP and WordPress to integrate and synchronize data with external platforms, ensuring seamless data flow with tools such as Atlas and Rainbow Map (rainbowmap.ilga-europe.org, contraception.srhrpolicyhub.org).',
+                    'Designed and built responsive frontend applications using Vanilla JavaScript and Bootstrap, with a strong focus on performance, accessibility, and cross-browser compatibility.',
+                    'Developed custom portfolio and showcase websites from scratch, handling layout, interactivity, and responsive design (e.g. rodrigoalb.com).',
+                    'Implemented frontend animations and interactive components using modern JavaScript to enhance user experience.',
+                    'Worked independently across the full development lifecycle, from requirements gathering and implementation to testing, deployment, and maintenance.',
+                ],
+                tech: ['React', 'NextJS', 'Tailwind CSS', 'Responsive Design', 'Prisma', 'PHP', 'Wordpress', 'MySQL', 'HTML & CSS', 'Bootstrap', 'JavaScript']
+            },
+            {
+                dates: '01/2025 — 03/2026',
                 title: 'Software Engineer',
                 company: 'OddsScanner Group',
                 link: 'https://oddsscannergroup.com',
-                description: 'Work on the development and modernisation of large-scale, high-traffic web platforms, contributing across the stack with a strong focus on frontend engineering, performance, SEO, and scalability.',
+                description: 'Worked on the development and modernisation of large-scale, high-traffic web platforms, contributing across the stack with a strong focus on frontend engineering, performance, SEO, and scalability.',
                 achievements: [
                     'Rebuilt a large-scale web platform, delivering a modern and responsive user experience.',
                     'Improved Google PageSpeed performance scores on key pages from ~60 to 75+',
@@ -57,37 +74,72 @@ export const translations = {
                     'Ongoing performance and SEO optimisation, focusing on page speed improvements, technical audits, and search rankings visibility.',
                 ],
                 tech: ['PHP', 'JavaScript', 'RestAPI', 'Responsive Design', 'Wordpress', 'MySQL', 'HTML & CSS', 'SEO']
-            },
-            {
-                dates: '01/2023 — Present',
-                title: 'Software Developer',
-                company: 'Freelancer',
-                link: '#',
-                description: 'Collaborating with clients to design and build responsive, performance-focused web applications and features, working across the stack from frontend implementation to backend integrations.',
-                achievements: [
-                    'Developed a backend feature using PHP and WordPress to integrate and synchronize data with external platforms, ensuring seamless data flow with tools such as Atlas and Rainbow Map (rainbowmap.ilga-europe.org, contraception.srhrpolicyhub.org).',
-                    'Designed and built responsive frontend applications using Vanilla JavaScript and Bootstrap, with a strong focus on performance, accessibility, and cross-browser compatibility.',
-                    'Developed custom portfolio and showcase websites from scratch, handling layout, interactivity, and responsive design (e.g. rodrigoalb.com).',
-                    'Implemented frontend animations and interactive components using modern JavaScript to enhance user experience.',
-                    'Worked independently across the full development lifecycle, from requirements gathering and implementation to testing, deployment, and maintenance.',
-                ],
-                tech: ['React', 'NextJS', 'Tailwind CSS', 'Responsive Design', 'Prisma', 'PHP', 'Wordpress', 'MySQL', 'HTML & CSS', 'Bootstrap', 'JavaScript']
             }
         ],
         projects: [
             {
+                title: 'MZM Atlantic',
+                meta: 'Web studio · Lisbon',
+                thumbnail: '/MzmAtlanticProjectThumbnail.webp',
+                description: 'Website for a web studio building sites for local businesses in Lisbon and Cascais, built with Astro and deployed on Vercel.',
+                link: 'https://mzmatlantic.pt',
+                tech: ['Astro', 'JavaScript', 'Vercel', 'SEO', 'Responsive Design']
+            },
+            {
+                title: 'MUTO',
+                meta: 'Architecture & engineering · Lisbon',
+                thumbnail: '/MutoProjectThumbnail.webp',
+                description: 'Multi-language website for an architecture and engineering studio in Lisbon with projects in Portugal and Luxembourg, built on WordPress and Elementor.',
+                link: 'https://muto.pt',
+                tech: ['WordPress', 'Elementor', 'PHP', 'JavaScript', 'i18n', 'Responsive Design']
+            },
+            {
+                title: 'MUTO Real Estate',
+                meta: 'Real estate · Portugal',
+                thumbnail: '/MutoRealEstateProjectThumbnail.webp',
+                description: 'Website connecting investors to off-market real estate opportunities in Portugal, built with Astro and deployed on Vercel.',
+                link: 'https://mutorealestate.pt',
+                tech: ['Astro', 'JavaScript', 'Vercel', 'SEO', 'Responsive Design']
+            },
+            {
+                title: 'Credirumo',
+                meta: 'Financial services · Portugal',
+                thumbnail: '/CredirumoProjectThumbnail.webp',
+                description: 'Multi-language website for a credit intermediary registered with the Bank of Portugal, featuring a loan simulator, built with Astro and served through Cloudflare.',
+                link: 'https://credirumo.com',
+                tech: ['Astro', 'JavaScript', 'Cloudflare', 'i18n', 'SEO', 'Responsive Design']
+            },
+            {
+                title: 'Estúdio Pilates Cascais',
+                meta: 'Health & fitness · Cascais',
+                thumbnail: '/EstudioPilatesCascaisProjectThumbnail.webp',
+                description: 'Website for a Pilates studio in Cascais teaching the original method (Contrology), built with vanilla JavaScript and deployed on Vercel.',
+                link: 'https://estudiopilatescascais.com',
+                tech: ['JavaScript', 'HTML & CSS', 'Vercel', 'SEO', 'Responsive Design']
+            },
+            {
+                title: 'Operafest Lisboa & Oeiras',
+                meta: 'Culture · Opera festival',
+                thumbnail: '/OperafestLisboaProjectThumbnail.webp',
+                description: 'Website for the Operafest Lisboa & Oeiras opera festival, built on WordPress with a custom child theme and multi-language support.',
+                link: 'https://www.operafestlisboa.com/pt/',
+                tech: ['WordPress', 'PHP', 'JavaScript', 'i18n', 'Responsive Design']
+            },
+            {
+                title: 'Portal da Ópera Portuguesa',
+                meta: 'Culture · Opera',
+                thumbnail: '/PortalDaOperaPortuguesaProjectThumbnail.webp',
+                description: 'Multi-language website dedicated to making Portuguese opera accessible to everyone, built on WordPress with Elementor Pro.',
+                link: 'https://portaldaoperaportuguesa.com/',
+                tech: ['WordPress', 'Elementor', 'PHP', 'JavaScript', 'i18n', 'Responsive Design']
+            },
+            {
                 title: 'Oddsscanner',
+                meta: 'Sports media · OddsScanner Group',
                 thumbnail: '/OddsscannerProjectThumbnail.webp',
                 description: 'A large-scale, SEO-driven, performance-focused web platform built with NextJS, React and Tailwind CSS.',
                 link: 'https://oddsscanner.com',
                 tech: ['React', 'NextJS', 'Tailwind CSS', 'Responsive Design', 'SEO', 'Core Web Vitals']
-            },
-            {
-                title: 'ZeInacioCB Portfolio',
-                thumbnail: '/MyPortfolioProjectThumbnail.webp',
-                description: 'A multi-language developer portfolio built with React and Vite, and styled with Tailwind CSS.',
-                link: 'https://zeinaciocb.dev/',
-                tech: ['React', 'Vite', 'Tailwind CSS', 'JavaScript', 'i18n']
             },
             {
                 title: 'Cinematographer Portfolio',
@@ -98,6 +150,7 @@ export const translations = {
             },
             {
                 title: 'Correio Braziliense Apostas',
+                meta: 'Media partnership · OddsScanner Group',
                 thumbnail: '/CorreioBrazilienseApostasThumbnail.webp',
                 description: 'An SEO-driven website partnership built during my time at OddsScanner Group, using a custom stack built with PHP, MySQL, JavaScript and WordPress.',
                 link: 'https://www.correiobraziliense.com.br/apostas/',
@@ -105,6 +158,7 @@ export const translations = {
             },
             {
                 title: 'NoAtaque Apostas',
+                meta: 'Sports media · OddsScanner Group',
                 thumbnail: '/NoAtaqueApostasThumbnail.webp',
                 description: 'An SEO-driven website focused on performance and accessibility built with a custom stack using PHP, MySQL, JavaScript and WordPress during my time at OddsScanner Group.',
                 link: 'https://noataque.com.br/apostas/',
@@ -126,10 +180,12 @@ export const translations = {
         header: {
             name: "Zé Inácio Castelo Branco",
             title: "Software Engineer",
-            description: "Dedicado a construir produtos e experiências digitais acessíveis e inclusivas para a web. Actualmente interessado em aprofundar as minhas skills de Backend Engineering.",
+            description: "Dedicado a construir aplicações web escaláveis, de alto desempenho e otimizadas para SEO. Atualmente a aprofundar as minhas skills de Backend Engineering.",
             socials: [
                 { id: 'github', url: 'https://github.com/ZeInacioCB' },
-                { id: 'linkedin', url: 'https://www.linkedin.com/in/jose-inacio-castelo-branco/' }
+                { id: 'linkedin', url: 'https://www.linkedin.com/in/jose-inacio-castelo-branco/' },
+                { id: 'instagram', url: 'https://instagram.com/zeinaciocb' },
+                { id: 'email', url: 'mailto:zeinaciocb@gmail.com' }
             ]
         },
         nav: {
@@ -141,17 +197,31 @@ export const translations = {
             paragraphs: [
                 "Sou Software Engineer e Frontend Engineer com mais de 3 anos de experiência no desenvolvimento de aplicações web rápidas, escaláveis e otimizadas para SEO. O meu trabalho centra-se em transformar ideias em produtos limpos, fiáveis e fáceis de manter, com forte atenção ao desempenho, à experiência do utilizador e à escalabilidade a longo prazo.",
                 "Com formação em Engenharia Industrial, abordo o desenvolvimento de software com uma mentalidade prática e estruturada. Valorizo a eficiência, a clareza e a criação de soluções sólidas e duradouras, quer seja a melhorar uma plataforma existente ou a lançar novas funcionalidades.",
-                "Na OddsScanner Group, trabalho em plataformas de produção de grande escala, como <a href='https://oddsscanner.com' target='_blank' rel='noopener noreferrer'>oddsscanner.com</a>, onde participo na reconstrução e modernização do produto utilizando React, NextJS e TailwindCSS. As minhas contribuições focam-se frequentemente na otimização de desempenho, Core Web Vitals, acessibilidade e interfaces responsivas e multiplataforma para websites de elevado tráfego.",
-                "Como freelancer, apoio equipas no desenvolvimento frontend, em projetos com React e NextJS, otimização de performance e SEO, e criação de interfaces escaláveis. Trabalho também com PHP, SQL/MySQL e WordPress, e sinto-me confortável a integrar codebases existentes, colaborar remotamente e assumir responsabilidade de funcionalidades de ponta a ponta."
+                "Atualmente, como freelancer, apoio equipas no desenvolvimento frontend, em projetos com React e NextJS, otimização de performance e SEO, e criação de interfaces escaláveis. Trabalho também com PHP, SQL/MySQL e WordPress, e sinto-me confortável a integrar codebases existentes, colaborar remotamente e assumir responsabilidade de funcionalidades de ponta a ponta.",
+                "Anteriormente, na OddsScanner Group (até março de 2026), trabalhei em plataformas de produção de grande escala, como <a href='https://oddsscanner.com' target='_blank' rel='noopener noreferrer'>oddsscanner.com</a>, onde participei na reconstrução e modernização do produto utilizando React, NextJS e TailwindCSS. As minhas contribuições focaram-se frequentemente na otimização de desempenho, Core Web Vitals, acessibilidade e interfaces responsivas e multiplataforma para websites de elevado tráfego.",
             ]
         },
         experience: [
             {
-                dates: '01/2025 — Presente',
+                dates: '01/2023 — Presente',
+                title: 'Software Developer',
+                company: 'Freelancer',
+                link: null,
+                description: 'Colaboração com clientes no design e desenvolvimento de aplicações web e funcionalidades responsivas e orientadas ao desempenho, trabalhando em toda a stack desde a implementação frontend até integrações backend.',
+                achievements: [
+                    'Desenvolvimento de uma funcionalidade backend em PHP e WordPress para integrar e sincronizar dados externos, garantindo um fluxo de dados contínuo (rainbowmap.ilga-europe.org, contraception.srhrpolicyhub.org).',
+                    'Desenvolvimento de aplicações frontend responsivas utilizando Vanilla JavaScript e Bootstrap, com foco no desempenho, acessibilidade e compatibilidade entre navegadores.',
+                    'Criação de websites de portfólio e showcase personalizados a partir do zero, gerindo layout, interatividade e design responsivo (rodrigoalb.com).',
+                    'Trabalho independente em todo o ciclo de desenvolvimento, desde o levantamento de requisitos e implementação até testes, deploy e manutenção.',
+                ],
+                tech: ['React', 'NextJS', 'Tailwind CSS', 'Responsive Design', 'Prisma', 'PHP', 'Wordpress', 'MySQL', 'HTML & CSS', 'Bootstrap', 'JavaScript']
+            },
+            {
+                dates: '01/2025 — 03/2026',
                 title: 'Software Engineer',
                 company: 'OddsScanner Group',
                 link: 'https://oddsscannergroup.com',
-                description: 'Trabalho no desenvolvimento e modernização de grandes escala, plataformas web de alto tráfego, contribuindo em todo o stack com um forte foco na engenharia de frontend, performance, SEO e escalabilidade.',
+                description: 'Trabalhei no desenvolvimento e modernização de plataformas web de grande escala e alto tráfego, contribuindo em todo o stack com um forte foco na engenharia de frontend, performance, SEO e escalabilidade.',
                 achievements: [
                     'Reconstrução de uma plataforma web de grande escala com uma experiência moderna e responsiva.',
                     'Melhoria das pontuações do Google PageSpeed em páginas-chave de ~60 para 75+',
@@ -175,36 +245,72 @@ export const translations = {
                     'Otimização contínua de desempenho e SEO, com foco na melhoria da velocidade das páginas, auditorias técnicas e visibilidade nos rankings de pesquisa.',
                 ],
                 tech: ['PHP', 'JavaScript', 'RestAPI', 'Responsive Design', 'Wordpress', 'MySQL', 'HTML & CSS', 'SEO']
-            },
-            {
-                dates: '01/2023 — Presente',
-                title: 'Software Developer',
-                company: 'Freelancer',
-                link: '/',
-                description: 'Colaboração com clientes no design e desenvolvimento de aplicações web e funcionalidades responsivas e orientadas ao desempenho, trabalhando em toda a stack desde a implementação frontend até integrações backend.',
-                achievements: [
-                    'Desenvolvimento de uma funcionalidade backend em PHP e WordPress para integrar e sincronizar dados externos, garantindo um fluxo de dados contínuo (rainbowmap.ilga-europe.org, contraception.srhrpolicyhub.org).',
-                    'Desenvolvimento de aplicações frontend responsivas utilizando Vanilla JavaScript e Bootstrap, com foco no desempenho, acessibilidade e compatibilidade entre navegadores.',
-                    'Criação de websites de portfólio e showcase personalizados a partir do zero, gerindo layout, interatividade e design responsivo (rodrigoalb.com).',
-                    'Trabalho independente em todo o ciclo de desenvolvimento, desde o levantamento de requisitos e implementação até testes, deploy e manutenção.',
-                ],
-                tech: ['React', 'NextJS', 'Tailwind CSS', 'Responsive Design', 'Prisma', 'PHP', 'Wordpress', 'MySQL', 'HTML & CSS', 'Bootstrap', 'JavaScript']
             }
         ],
         projects: [
             {
+                title: 'MZM Atlantic',
+                meta: 'Estúdio web · Lisboa',
+                thumbnail: '/MzmAtlanticProjectThumbnail.webp',
+                description: 'Website de um estúdio web que cria sites para negócios locais em Lisboa e Cascais, desenvolvido com Astro e implementado na Vercel.',
+                link: 'https://mzmatlantic.pt',
+                tech: ['Astro', 'JavaScript', 'Vercel', 'SEO', 'Responsive Design']
+            },
+            {
+                title: 'MUTO',
+                meta: 'Arquitetura e engenharia · Lisboa',
+                thumbnail: '/MutoProjectThumbnail.webp',
+                description: 'Website multi-idioma de um estúdio de arquitetura e engenharia em Lisboa com projetos em Portugal e no Luxemburgo, desenvolvido em WordPress e Elementor.',
+                link: 'https://muto.pt',
+                tech: ['WordPress', 'Elementor', 'PHP', 'JavaScript', 'i18n', 'Responsive Design']
+            },
+            {
+                title: 'MUTO Real Estate',
+                meta: 'Imobiliário · Portugal',
+                thumbnail: '/MutoRealEstateProjectThumbnail.webp',
+                description: 'Website que liga investidores a oportunidades imobiliárias off market em Portugal, desenvolvido com Astro e implementado na Vercel.',
+                link: 'https://mutorealestate.pt',
+                tech: ['Astro', 'JavaScript', 'Vercel', 'SEO', 'Responsive Design']
+            },
+            {
+                title: 'Credirumo',
+                meta: 'Serviços financeiros · Portugal',
+                thumbnail: '/CredirumoProjectThumbnail.webp',
+                description: 'Website multi-idioma de um intermediário de crédito registado no Banco de Portugal, com simulador de crédito, desenvolvido com Astro e servido através da Cloudflare.',
+                link: 'https://credirumo.com',
+                tech: ['Astro', 'JavaScript', 'Cloudflare', 'i18n', 'SEO', 'Responsive Design']
+            },
+            {
+                title: 'Estúdio Pilates Cascais',
+                meta: 'Saúde e bem-estar · Cascais',
+                thumbnail: '/EstudioPilatesCascaisProjectThumbnail.webp',
+                description: 'Website de um estúdio de Pilates em Cascais que ensina o método original (Contrologia), desenvolvido com JavaScript puro e implementado na Vercel.',
+                link: 'https://estudiopilatescascais.com',
+                tech: ['JavaScript', 'HTML & CSS', 'Vercel', 'SEO', 'Responsive Design']
+            },
+            {
+                title: 'Operafest Lisboa & Oeiras',
+                meta: 'Cultura · Festival de ópera',
+                thumbnail: '/OperafestLisboaProjectThumbnail.webp',
+                description: 'Website do festival de ópera Operafest Lisboa & Oeiras, desenvolvido em WordPress com child theme personalizado e suporte multi-idioma.',
+                link: 'https://www.operafestlisboa.com/pt/',
+                tech: ['WordPress', 'PHP', 'JavaScript', 'i18n', 'Responsive Design']
+            },
+            {
+                title: 'Portal da Ópera Portuguesa',
+                meta: 'Cultura · Ópera',
+                thumbnail: '/PortalDaOperaPortuguesaProjectThumbnail.webp',
+                description: 'Website multi-idioma dedicado a tornar a ópera portuguesa acessível a todos, desenvolvido em WordPress com Elementor Pro.',
+                link: 'https://portaldaoperaportuguesa.com/',
+                tech: ['WordPress', 'Elementor', 'PHP', 'JavaScript', 'i18n', 'Responsive Design']
+            },
+            {
                 title: 'Oddsscanner',
+                meta: 'Media desportiva · OddsScanner Group',
                 thumbnail: '/OddsscannerProjectThumbnail.webp',
                 description: 'Plataforma web de grande escala, orientada a SEO e focada no desempenho. Desenvolvida com NextJS, React e Tailwind CSS.',
                 link: 'https://oddsscanner.com',
                 tech: ['React', 'NextJS', 'Tailwind CSS', 'Responsive Design', 'SEO', 'Core Web Vitals']
-            },
-            {
-                title: 'ZeInacioCB Portfolio',
-                thumbnail: '/MyPortfolioProjectThumbnail.webp',
-                description: 'O meu portfólio multi-idioma construído com React e Vite, com styling em Tailwind CSS e implementado com Vercel.',
-                link: 'https://zeinaciocb.dev/',
-                tech: ['React', 'Vite', 'Tailwind CSS', 'JavaScript', 'i18n']
             },
             {
                 title: 'Cinematographer Portfolio',
@@ -215,6 +321,7 @@ export const translations = {
             },
             {
                 title: 'Correio Braziliense Apostas',
+                meta: 'Parceria de media · OddsScanner Group',
                 thumbnail: '/CorreioBrazilienseApostasThumbnail.webp',
                 description: 'Parceria de website orientado a SEO desenvolvida durante o meu tempo na OddsScanner Group, utilizando uma stack personalizada com PHP, MySQL, JavaScript e WordPress.',
                 link: 'https://www.correiobraziliense.com.br/apostas/',
@@ -222,6 +329,7 @@ export const translations = {
             },
             {
                 title: 'NoAtaque Apostas',
+                meta: 'Media desportiva · OddsScanner Group',
                 thumbnail: '/NoAtaqueApostasThumbnail.webp',
                 description: 'Website orientado a SEO, focado em desempenho e acessibilidade, desenvolvido durante o meu tempo na OddsScanner Group com uma stack personalizada em PHP, MySQL, JavaScript e WordPress.',
                 link: 'https://noataque.com.br/apostas/',
@@ -243,10 +351,12 @@ export const translations = {
         header: {
             name: "Zé Inácio Castelo Branco",
             title: "Software Engineer",
-            description: "Construyo productos y experiencias digitales accesibles e inclusivas para la web. Actualmente me dedico a aprofundar mis skills de Backend Engineering.",
+            description: "Construyo aplicaciones web escalables, de alto rendimiento y optimizadas para SEO. Actualmente profundizando en mis skills de Backend Engineering.",
             socials: [
                 { id: 'github', url: 'https://github.com/ZeInacioCB' },
-                { id: 'linkedin', url: 'https://www.linkedin.com/in/jose-inacio-castelo-branco/' }
+                { id: 'linkedin', url: 'https://www.linkedin.com/in/jose-inacio-castelo-branco/' },
+                { id: 'instagram', url: 'https://instagram.com/zeinaciocb' },
+                { id: 'email', url: 'mailto:zeinaciocb@gmail.com' }
             ]
         },
         nav: {
@@ -258,17 +368,31 @@ export const translations = {
             paragraphs: [
                 "Soy Software Engineer y Frontend Engineer con más de 3 años de experiencia desarrollando aplicaciones web rápidas, escalables y optimizadas para SEO. Mi trabajo se centra en transformar ideas en productos limpios, fiables y mantenibles, con una fuerte atención al rendimiento, la experiencia de usuario y la escalabilidad a largo plazo.",
                 "Con formación en Ingeniería Industrial, afronto el desarrollo de software con una mentalidad práctica y estructurada. Valoro la eficiencia, la claridad y la creación de soluciones sólidas y duraderas, ya sea mejorando una plataforma existente o lanzando nuevas funcionalidades.",
-                "En OddsScanner Group, trabajo en plataformas de producción de gran escala como <a href='https://oddsscanner.com' target='_blank' rel='noopener noreferrer'>oddsscanner.com</a>, donde ayudé a reconstruir y modernizar productos clave utilizando React, NextJS y TailwindCSS. Mis contribuciones suelen centrarse en la optimización del rendimiento, Core Web Vitals, accesibilidad e interfaces responsivas y multiplataforma para sitios web de alto tráfico.",
-                "Como freelance, apoyo a equipos en desarrollo frontend, proyectos con React y NextJS, mejoras de rendimiento y SEO, y sistemas de UI escalables. También trabajo con PHP, SQL/MySQL y WordPress, y me adapto fácilmente a bases de código existentes, colaboración remota y gestión de funcionalidades de principio a fin."
+                "Actualmente, como freelance, apoyo a equipos en desarrollo frontend, proyectos con React y NextJS, mejoras de rendimiento y SEO, y sistemas de UI escalables. También trabajo con PHP, SQL/MySQL y WordPress, y me adapto fácilmente a bases de código existentes, colaboración remota y gestión de funcionalidades de principio a fin.",
+                "Anteriormente, en OddsScanner Group (hasta marzo de 2026), trabajé en plataformas de producción de gran escala como <a href='https://oddsscanner.com' target='_blank' rel='noopener noreferrer'>oddsscanner.com</a>, donde ayudé a reconstruir y modernizar productos clave utilizando React, NextJS y TailwindCSS. Mis contribuciones solían centrarse en la optimización del rendimiento, Core Web Vitals, accesibilidad e interfaces responsivas y multiplataforma para sitios web de alto tráfico.",
             ]
         },
         experience: [
             {
-                dates: '01/2025 — Presente',
+                dates: '01/2023 — Presente',
+                title: 'Software Developer',
+                company: 'Freelancer',
+                link: null,
+                description: 'Colaboración con clientes en el diseño y desarrollo de aplicaciones web y funcionalidades responsivas y orientadas al rendimiento, trabajando a lo largo de toda la stack desde la implementación frontend hasta integraciones backend.',
+                achievements: [
+                    'Desarrollo de una funcionalidad backend en PHP y WordPress para integrar y sincronizar datos con plataformas externas, garantizando un flujo de datos continuo con herramientas como Atlas y Rainbow Map (rainbowmap.ilga-europe.org, contraception.srhrpolicyhub.org).',
+                    'Diseño y desarrollo de aplicaciones frontend responsivas utilizando JavaScript puro y Bootstrap, con un fuerte enfoque en rendimiento, accesibilidad y compatibilidad entre navegadores.',
+                    'Creación de sitios web de portafolio y showcase personalizados desde cero, gestionando layout, interactividad y diseño responsivo (por ejemplo, rodrigoalb.com).',
+                    'Trabajo independiente a lo largo de todo el ciclo de desarrollo, desde la recopilación de requisitos y la implementación hasta pruebas, despliegue y mantenimiento.',
+                ],
+                tech: ['React', 'NextJS', 'Tailwind CSS', 'Responsive Design', 'Prisma', 'PHP', 'Wordpress', 'MySQL', 'HTML & CSS', 'Bootstrap', 'JavaScript']
+            },
+            {
+                dates: '01/2025 — 03/2026',
                 title: 'Software Engineer',
                 company: 'OddsScanner Group',
                 link: 'https://oddsscannergroup.com',
-                description: 'Desarrollo y modernización de plataformas web de gran escala y alto tráfico, contribuyendo a lo largo de toda la stack con un fuerte enfoque en frontend, rendimiento, SEO y escalabilidad.',
+                description: 'Desarrollé y modernicé plataformas web de gran escala y alto tráfico, contribuyendo a lo largo de toda la stack con un fuerte enfoque en frontend, rendimiento, SEO y escalabilidad.',
                 achievements: [
                     'Reconstrucción de una plataforma web de gran escala desde cero, ofreciendo una experiencia de usuario moderna, responsiva y multiplataforma.',
                     'Mejora de las puntuaciones de Google PageSpeed en páginas clave de aproximadamente 60 a 75+.',
@@ -292,36 +416,72 @@ export const translations = {
                     'Optimización continua de rendimiento y SEO, con enfoque en la mejora de la velocidad de las páginas, auditorías técnicas y visibilidad en los rankings de búsqueda.',
                 ],
                 tech: ['PHP', 'JavaScript', 'RestAPI', 'Responsive Design', 'Wordpress', 'MySQL', 'HTML & CSS', 'SEO']
-            },
-            {
-                dates: '01/2023 — Presente',
-                title: 'Software Developer',
-                company: 'Freelancer',
-                link: '#',
-                description: 'Colaboración con clientes en el diseño y desarrollo de aplicaciones web y funcionalidades responsivas y orientadas al rendimiento, trabajando a lo largo de toda la stack desde la implementación frontend hasta integraciones backend.',
-                achievements: [
-                    'Desarrollo de una funcionalidad backend en PHP y WordPress para integrar y sincronizar datos con plataformas externas, garantizando un flujo de datos continuo con herramientas como Atlas y Rainbow Map (rainbowmap.ilga-europe.org, contraception.srhrpolicyhub.org).',
-                    'Diseño y desarrollo de aplicaciones frontend responsivas utilizando JavaScript puro y Bootstrap, con un fuerte enfoque en rendimiento, accesibilidad y compatibilidad entre navegadores.',
-                    'Creación de sitios web de portafolio y showcase personalizados desde cero, gestionando layout, interactividad y diseño responsivo (por ejemplo, rodrigoalb.com).',
-                    'Trabajo independiente a lo largo de todo el ciclo de desarrollo, desde la recopilación de requisitos y la implementación hasta pruebas, despliegue y mantenimiento.',
-                ],
-                tech: ['React', 'NextJS', 'Tailwind CSS', 'Responsive Design', 'Prisma', 'PHP', 'Wordpress', 'MySQL', 'HTML & CSS', 'Bootstrap', 'JavaScript']
             }
         ],
         projects: [
             {
+                title: 'MZM Atlantic',
+                meta: 'Estudio web · Lisboa',
+                thumbnail: '/MzmAtlanticProjectThumbnail.webp',
+                description: 'Sitio web de un estudio web que crea sitios para negocios locales en Lisboa y Cascais, desarrollado con Astro y desplegado en Vercel.',
+                link: 'https://mzmatlantic.pt',
+                tech: ['Astro', 'JavaScript', 'Vercel', 'SEO', 'Responsive Design']
+            },
+            {
+                title: 'MUTO',
+                meta: 'Arquitectura e ingeniería · Lisboa',
+                thumbnail: '/MutoProjectThumbnail.webp',
+                description: 'Sitio web multiidioma de un estudio de arquitectura e ingeniería en Lisboa con proyectos en Portugal y Luxemburgo, desarrollado en WordPress y Elementor.',
+                link: 'https://muto.pt',
+                tech: ['WordPress', 'Elementor', 'PHP', 'JavaScript', 'i18n', 'Responsive Design']
+            },
+            {
+                title: 'MUTO Real Estate',
+                meta: 'Inmobiliaria · Portugal',
+                thumbnail: '/MutoRealEstateProjectThumbnail.webp',
+                description: 'Sitio web que conecta inversores con oportunidades inmobiliarias off market en Portugal, desarrollado con Astro y desplegado en Vercel.',
+                link: 'https://mutorealestate.pt',
+                tech: ['Astro', 'JavaScript', 'Vercel', 'SEO', 'Responsive Design']
+            },
+            {
+                title: 'Credirumo',
+                meta: 'Servicios financieros · Portugal',
+                thumbnail: '/CredirumoProjectThumbnail.webp',
+                description: 'Sitio web multiidioma de un intermediario de crédito registrado en el Banco de Portugal, con simulador de crédito, desarrollado con Astro y servido a través de Cloudflare.',
+                link: 'https://credirumo.com',
+                tech: ['Astro', 'JavaScript', 'Cloudflare', 'i18n', 'SEO', 'Responsive Design']
+            },
+            {
+                title: 'Estúdio Pilates Cascais',
+                meta: 'Salud y bienestar · Cascais',
+                thumbnail: '/EstudioPilatesCascaisProjectThumbnail.webp',
+                description: 'Sitio web de un estudio de Pilates en Cascais que enseña el método original (Contrología), desarrollado con JavaScript puro y desplegado en Vercel.',
+                link: 'https://estudiopilatescascais.com',
+                tech: ['JavaScript', 'HTML & CSS', 'Vercel', 'SEO', 'Responsive Design']
+            },
+            {
+                title: 'Operafest Lisboa & Oeiras',
+                meta: 'Cultura · Festival de ópera',
+                thumbnail: '/OperafestLisboaProjectThumbnail.webp',
+                description: 'Sitio web del festival de ópera Operafest Lisboa & Oeiras, desarrollado en WordPress con un child theme personalizado y soporte multiidioma.',
+                link: 'https://www.operafestlisboa.com/pt/',
+                tech: ['WordPress', 'PHP', 'JavaScript', 'i18n', 'Responsive Design']
+            },
+            {
+                title: 'Portal da Ópera Portuguesa',
+                meta: 'Cultura · Ópera',
+                thumbnail: '/PortalDaOperaPortuguesaProjectThumbnail.webp',
+                description: 'Sitio web multiidioma dedicado a hacer la ópera portuguesa accesible para todos, desarrollado en WordPress con Elementor Pro.',
+                link: 'https://portaldaoperaportuguesa.com/',
+                tech: ['WordPress', 'Elementor', 'PHP', 'JavaScript', 'i18n', 'Responsive Design']
+            },
+            {
                 title: 'Oddsscanner',
+                meta: 'Medios deportivos · OddsScanner Group',
                 thumbnail: '/OddsscannerProjectThumbnail.webp',
                 description: 'Plataforma web de gran escala, orientada a SEO y centrada en el rendimiento, desarrollada con NextJS, React y Tailwind CSS.',
                 link: 'https://oddsscanner.com',
                 tech: ['React', 'NextJS', 'Tailwind CSS', 'Responsive Design', 'SEO', 'Core Web Vitals']
-            },
-            {
-                title: 'ZeInacioCB Portfolio',
-                thumbnail: '/MyPortfolioProjectThumbnail.webp',
-                description: 'Mi portafolio de desarrollador multiidioma construido con React y Vite, estilizado con Tailwind CSS y desplegado en Vercel.',
-                link: 'https://zeinaciocb.dev/',
-                tech: ['React', 'Vite', 'Tailwind CSS', 'JavaScript', 'i18n']
             },
             {
                 title: 'Cinematographer Portfolio',
@@ -332,13 +492,15 @@ export const translations = {
             },
             {
                 title: 'Correio Braziliense Apostas',
+                meta: 'Alianza de medios · OddsScanner Group',
                 thumbnail: '/CorreioBrazilienseApostasThumbnail.webp',
-                description: 'UColaboración en un sitio web orientado a SEO desarrollada durante mi etapa en OddsScanner Group, utilizando una stack personalizada con PHP, MySQL, JavaScript y WordPress.',
+                description: 'Colaboración en un sitio web orientado a SEO desarrollado durante mi etapa en OddsScanner Group, utilizando una stack personalizada con PHP, MySQL, JavaScript y WordPress.',
                 link: 'https://www.correiobraziliense.com.br/apostas/',
                 tech: ['PHP', 'MySQL', 'JavaScript', 'WordPress', 'SEO', 'Performance', 'Responsive Design']
             },
             {
                 title: 'NoAtaque Apostas',
+                meta: 'Medios deportivos · OddsScanner Group',
                 thumbnail: '/NoAtaqueApostasThumbnail.webp',
                 description: 'Sitio web orientado a SEO, centrado en rendimiento y accesibilidad, desarrollado durante mi etapa en OddsScanner Group con una stack personalizada basada en PHP, MySQL, JavaScript y WordPress.',
                 link: 'https://noataque.com.br/apostas/',
@@ -346,7 +508,7 @@ export const translations = {
             }
         ],
         footer: {
-            text: 'Construido con <a href="https://react.dev/" target="_blank" rel="noreferrer">React</a> & <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">Tailwind CSS</a>, desarrollado con <a href="https://vite.dev/" target="_blank" rel="noreferrer">Vite</a> & <a href="https://antigravity.google/" target="_blank" rel="noreferrer">Antigravity</a>, implementado con <a href="https://vercel.com" target="_blank" rel="noreferrer">Vercel</a>, y hecho por <a href="https://github.com/ZeInacioCB" target="_blank" rel="noreferrer">Ze Inácio Castelo Branco</a>'
+            text: 'Construido con <a href="https://react.dev/" target="_blank" rel="noreferrer">React</a> & <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">Tailwind CSS</a>, desarrollado con <a href="https://vite.dev/" target="_blank" rel="noreferrer">Vite</a> & <a href="https://antigravity.google/" target="_blank" rel="noreferrer">Antigravity</a>, implementado con <a href="https://vercel.com" target="_blank" rel="noreferrer">Vercel</a>, y hecho por <a href="https://github.com/ZeInacioCB" target="_blank" rel="noreferrer">ZeInacioCB</a>'
         },
         viewResume: 'Ver Currículum Completo',
         resumeUrl: '/JoseInacioCasteloBranco_SoftwareEngineer_20260206_ES.pdf'

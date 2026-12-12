@@ -1,0 +1,78 @@
+{
+  "source": "https://brittanychiang.com/",
+  "captured": "2026-12-11",
+  "viewport": "1440x900",
+  "colors": {
+    "background": "#0F172A",
+    "textHeading": "#E2E8F0",
+    "textBody": "#94A3B8",
+    "textMeta": "#64748B",
+    "navLineInactive": "#475569",
+    "accent": "#5EEAD4",
+    "accentSoft": "rgba(45, 212, 191, 0.1)",
+    "hoverSurface": "rgba(30, 41, 59, 0.5)",
+    "glow": "radial-gradient(600px at var(--mouse), rgba(29, 78, 216, 0.15), transparent 80%)"
+  },
+  "typography": {
+    "families": ["Inter"],
+    "scale": [
+      { "role": "name", "size": 48, "lineHeight": 48, "weight": 700, "tracking": "-1.2px" },
+      { "role": "role", "size": 20, "lineHeight": 28, "weight": 500, "tracking": "-0.5px" },
+      { "role": "body", "size": 16, "lineHeight": 26, "weight": 400 },
+      { "role": "cardTitle", "size": 16, "lineHeight": 22, "weight": 500 },
+      { "role": "description", "size": 14, "lineHeight": 20, "weight": 400 },
+      { "role": "chip", "size": 12, "lineHeight": 20, "weight": 500 },
+      { "role": "meta", "size": 12, "lineHeight": 16, "weight": 700, "tracking": "1.2px", "transform": "uppercase" }
+    ]
+  },
+  "spacing": { "base": 4, "common": [4, 8, 12, 16, 48], "sectionGap": 144 },
+  "radii": { "chip": "9999px", "thumbnail": "4px", "hoverLayer": "6px" },
+  "shadows": {
+    "rest": "none",
+    "hover": "inset 0 1px 0 0 rgba(148, 163, 184, 0.1), drop-shadow-lg"
+  },
+  "layout": {
+    "maxWidth": "1280px",
+    "columns": { "header": "48%", "main": "52%" },
+    "headerSticky": true,
+    "cardGrid": "grid-cols-8 (2 + 6)"
+  },
+  "motion": {
+    "durations": ["150ms", "300ms"],
+    "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+    "listHoverDim": 0.5,
+    "focusVisible": true,
+    "reducedMotion": true
+  },
+  "tasteDNA": [
+    {
+      "name": "One accent, one place",
+      "trigger": "Text-only page on a dark field",
+      "decision": "Teal confined to tech chips; titles and links stay near-white",
+      "reason": "Eye maps teal to skills; headings win hierarchy without colour",
+      "evidence": "#5EEAD4 in 37 chip nodes + ::selection only"
+    },
+    {
+      "name": "No cards until you ask",
+      "type": "restraint",
+      "trigger": "14 stacked items in one column",
+      "decision": "Surface only on hover; siblings fade to 50%",
+      "reason": "Avoids a grid of boxes while keeping the affordance",
+      "evidence": "0 resting box-shadows; hover layer only in group-hover"
+    },
+    {
+      "name": "Hierarchy by tint, not size",
+      "trigger": "Many content levels",
+      "decision": "Five sizes; levels split by four slate tints",
+      "reason": "Small scale never breaks; tint shifts are quieter than size jumps",
+      "evidence": "Card title and body both 16px, #E2E8F0 vs #94A3B8"
+    },
+    {
+      "name": "The header is an index, not a hero",
+      "trigger": "Long single-page content",
+      "decision": "Sticky left column with name, nav, socials",
+      "reason": "Reads like a document with a persistent table of contents",
+      "evidence": "header lg:sticky lg:max-h-screen lg:justify-between, 48/52 split"
+    }
+  ]
+}

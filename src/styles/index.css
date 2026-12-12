@@ -1,95 +1,216 @@
 @import "tailwindcss";
 
-@theme {
-  /* Brittany Chiang inspired color palette */
-  --color-slate-50: #f8fafc;
-  --color-slate-100: #f1f5f9;
-  --color-slate-200: #e2e8f0;
-  --color-slate-300: #cbd5e1;
-  --color-slate-400: #94a3b8;
-  --color-slate-500: #64748b;
-  --color-slate-600: #475569;
-  --color-slate-700: #334155;
-  --color-slate-800: #1e293b;
-  --color-slate-900: #0f172a;
-  --color-slate-950: #020617;
+/*
+ * Design system: see docs/design-system.md. Dark only.
+ * Final theme = "Ardósia". Raw tokens live on :root; Tailwind utilities map onto them below.
+ * Components use semantic utilities / these vars only: never raw colour values.
+ */
 
-  --color-teal-300: #5eead4;
-  --color-teal-400: #2dd4bf;
-
-  --color-primary: var(--color-teal-300);
-  --color-secondary: var(--color-slate-200);
-  --color-background: var(--color-slate-900);
-  --color-surface: rgba(30, 41, 59, 0.5);
-  /* slate-800/50 */
-  --color-surface-hover: var(--color-slate-800);
-  --color-border: rgba(51, 65, 85, 0.5);
-  /* slate-700/50 */
-  --color-text-main: var(--color-slate-400);
-  --color-text-muted: var(--color-slate-500);
-  --color-card-hover: rgba(30, 41, 59, 0.5);
-  /* slate-800/50 */
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    /* Semantic overrides for light mode using standard CSS variable syntax */
-    --color-primary: #0d9488;
-    /* teal-600 */
-    --color-secondary: var(--color-slate-900);
-    --color-background: var(--color-slate-50);
-    --color-surface: var(--color-slate-100);
-    --color-surface-hover: var(--color-slate-200);
-    --color-border: var(--color-slate-300);
-    --color-text-main: var(--color-slate-600);
-    --color-text-muted: var(--color-slate-500);
-    --color-card-hover: rgba(226, 232, 240, 0.5);
-    /* slate-200/50 */
-    --color-glow: rgba(45, 212, 191, 0.15);
-    /* More vibrant teal glow for light mode */
-  }
-}
-
+/* Ardósia: mid-tone grey · lime (primary) · coral (personality) */
 :root {
-  font-family: var(--font-family-primary);
-  line-height: 1.5;
-  font-weight: 400;
+  --bg: #1f2328;
+  --surface: rgba(236, 239, 242, 0.04);
+  --surface-hover: rgba(236, 239, 242, 0.05);
+  --border: rgba(236, 239, 242, 0.11);
+  --text-heading: #eceff2;
+  --text-body: #a9b1ba;
+  --text-meta: #8b949e;
+  --accent: #c5e478;
+  --accent-2: #ff8c69;
+  --glow: rgba(255, 140, 105, 0.07);
+  --scrim: rgba(0, 0, 0, 0.4);
 
-  color-scheme: light dark;
-  background-color: var(--color-background);
-  color: var(--color-text-main);
+  /* Derived tints of primary (recomputed automatically by any preset that overrides --accent) */
+  --card-hover: color-mix(in srgb, var(--accent) 7%, transparent);
+  --grid-line: color-mix(in srgb, var(--accent) 9%, transparent);
+  --accent-halo: color-mix(in srgb, var(--accent) 15%, transparent);
+  --link-sweep: color-mix(in srgb, var(--accent) 18%, transparent);
 
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  /* Red Hat superfamily (from the former preset E) */
+  --ff-display: "Red Hat Display", ui-sans-serif, system-ui, sans-serif;
+  --ff-sans: "Red Hat Text", ui-sans-serif, system-ui, sans-serif;
+  --ff-mono: "Red Hat Mono", ui-monospace, Menlo, monospace;
+  --display-weight: 800;
+  --display-style: normal;
+  --display-tracking: -0.03em;
 
-  /* Applying smooth scroll to the html tag */
+  color-scheme: dark;
+}
+
+/* ------------------------------------------------------------------
+ * TEST PRESET (not shipped by default): open the site with ?palette=floresta
+ * to load it through PaletteSwitcher. Overrides only raw tokens.
+ * ------------------------------------------------------------------ */
+
+/* G · Floresta: deep forest · mandarin (primary) · crest yellow (personality).
+ * Page bg is a deeper forest (#013D30) so mandarin text passes AA; the brand #015D47 is the hover surface. */
+[data-palette="floresta"] {
+  --bg: #013d30;
+  --surface: rgba(1, 93, 71, 0.6);
+  --surface-hover: #015d47;
+  --card-hover: #015d47;
+  --border: rgba(243, 247, 238, 0.13);
+  --text-heading: #f3f7ee;
+  --text-body: #bcd3c8;
+  --text-meta: #a3c2b5;
+  --accent: #ff7a3d;
+  --accent-2: #e0f354;
+  --glow: rgba(224, 243, 84, 0.07);
+}
+
+@theme {
+  --font-sans: var(--ff-sans);
+  --font-mono: var(--ff-mono);
+  --font-display: var(--ff-display);
+
+  /* Semantic utilities (names kept from the previous system to limit churn) */
+  --color-primary: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --color-secondary: var(--text-heading);
+  --color-background: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-card-hover: var(--card-hover);
+  --color-border: var(--border);
+  --color-scrim: var(--scrim);
+  --color-text-main: var(--text-body);
+  --color-text-muted: var(--text-meta);
+}
+
+html {
   scroll-behavior: smooth;
   scrollbar-gutter: stable;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
   margin: 0;
   min-height: 100vh;
-  /* Applying background color to body as well for robustness on mobile */
-  background-color: var(--color-background);
-  @apply bg-background leading-relaxed text-text-main antialiased selection:bg-primary selection:text-white;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  @apply bg-background font-sans leading-relaxed text-text-main antialiased selection:bg-accent-2 selection:text-background;
 }
 
-/* Mouse follow background effect container */
+.display-name {
+  font-family: var(--ff-display);
+  font-weight: var(--display-weight);
+  font-style: var(--display-style);
+  letter-spacing: var(--display-tracking);
+}
+
+/* Background grid: static 48px engineering grid in primary, strongest behind the header,
+ * fading out before the reading column. No motion. */
+.ambient {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-position: -1px -1px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 90% at 0% 0%, #000 0%, transparent 70%);
+  mask-image: radial-gradient(ellipse 70% 90% at 0% 0%, #000 0%, transparent 70%);
+}
+
+/* Reading spine (desktop): 1px rail left of the content column. The primary fill ends at
+ * the middle of the viewport; section markers light up once reached. See ScrollSpine.jsx. */
+.scroll-spine {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .scroll-spine {
+    display: block;
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    bottom: 6rem; /* = main's lg:py-24, so the rail ends with the footer */
+    left: -2.75rem;
+    width: 1px;
+  }
+}
+
+/* Rail + fill live in their own masked layer so the mask does not clip the markers. */
+.scroll-spine__track {
+  position: absolute;
+  inset: 0;
+  background: var(--border);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 6rem);
+  mask-image: linear-gradient(to bottom, transparent, #000 6rem);
+}
+
+.scroll-spine__fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: var(--spine-fill, 0px);
+  background: linear-gradient(to bottom, var(--accent) calc(100% - 3rem), transparent);
+}
+
+.scroll-spine[data-complete="true"] .scroll-spine__fill {
+  background: var(--accent);
+}
+
+/* Closing marker at the very end of the rail (bottom of the footer) */
+.scroll-spine__marker--end {
+  top: auto;
+  bottom: -3px;
+  margin-top: 0;
+}
+
+.scroll-spine__marker {
+  position: absolute;
+  left: -3px;
+  width: 7px;
+  height: 7px;
+  border-radius: 9999px;
+  margin-top: 0.4rem;
+  border: 1px solid var(--text-meta);
+  background: var(--bg);
+  transition: background-color 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.scroll-spine__marker[data-active="true"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-halo);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-spine__marker {
+    transition: none;
+  }
+}
+
+/* Personality touch: list markers in experience achievements */
+#content li::marker {
+  color: var(--accent-2);
+}
+
+/* Mouse-follow glow */
 .glow-container {
   pointer-events: none;
   position: fixed;
   inset: 0;
   z-index: 30;
   transition-duration: 300ms;
-  background: radial-gradient(600px at var(--mouse-x, 0px) var(--mouse-y, 0px),
-      var(--color-glow, rgba(29, 78, 216, 0.15)),
-      transparent 80%);
+  background: radial-gradient(500px at var(--mouse-x, 0px) var(--mouse-y, 0px), var(--glow), transparent 80%);
 }
 
-/* Nav transition enhancement */
+@media (prefers-reduced-motion: reduce) {
+  .glow-container {
+    display: none;
+  }
+}
+
 .nav-indicator {
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -98,7 +219,28 @@ body {
   transition: color 0.3s ease;
 }
 
-/* Global link styles for content links (About paragraphs, etc.) */
+/* Content links inside paragraphs (About, footer) */
 #content p a {
-  @apply font-medium text-secondary transition-colors hover:text-primary focus-visible:text-primary;
+  @apply font-medium text-primary underline decoration-primary/40 decoration-1 underline-offset-4;
+  background-image: linear-gradient(var(--link-sweep), var(--link-sweep));
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: 0% 100%;
+  border-radius: 2px;
+  transition: background-size 0.3s cubic-bezier(0.4, 0, 0.2, 1), color 0.2s, text-decoration-color 0.2s;
+}
+#content p a:hover,
+#content p a:focus-visible {
+  background-size: 100% 100%;
+  color: var(--text-heading);
+  text-decoration-color: var(--accent);
+}
+@media (prefers-reduced-motion: reduce) {
+  #content p a { transition: none; }
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
 }

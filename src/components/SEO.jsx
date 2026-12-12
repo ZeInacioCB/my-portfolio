@@ -76,7 +76,7 @@ const SEO = () => {
         updateOgTag('og:description', t.seo.description);
         updateOgTag('og:url', canonicalUrl);
         updateOgTag('og:type', 'website');
-        updateOgTag('og:image', `${baseUrl}/og-image.webp`); // Assuming there's an OG image
+        updateOgTag('og:image', `${baseUrl}/og-image.jpg`);
 
         // Update Twitter tags
         const updateTwitterTag = (name, content) => {
@@ -92,7 +92,7 @@ const SEO = () => {
         updateTwitterTag('twitter:card', 'summary_large_image');
         updateTwitterTag('twitter:title', t.seo.title);
         updateTwitterTag('twitter:description', t.seo.description);
-        updateTwitterTag('twitter:image', `${baseUrl}/og-image.webp`);
+        updateTwitterTag('twitter:image', `${baseUrl}/og-image.jpg`);
 
         // Update Structured Data (JSON-LD)
         let scriptStructuredData = document.querySelector('script[type="application/ld+json"]');

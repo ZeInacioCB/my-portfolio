@@ -1,0 +1,44 @@
+<!doctype html>
+<!-- Source for public/og-image.jpg (1200×630). Render: open via the Vite dev server at
+     /docs/brand/og-template.html with a 1200×630 viewport and screenshot it. Colours = Ardósia tokens. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@800&family=Red+Hat+Text:wght@400;500&family=Red+Hat+Mono:wght@500&display=block" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #1f2328; --border: rgba(236,239,242,.11);
+    --text-heading: #eceff2; --text-body: #a9b1ba; --text-meta: #8b949e;
+    --accent: #c5e478; --accent-2: #ff8c69;
+    --grid-line: color-mix(in srgb, var(--accent) 9%, transparent);
+  }
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; background: var(--bg); }
+  .card { position: relative; width: 1200px; height: 630px; font-family: "Red Hat Text", sans-serif; color: var(--text-body); }
+  .grid { position: absolute; inset: 0;
+    background-image: linear-gradient(to right, var(--grid-line) 1px, transparent 1px), linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 48px 48px; background-position: -1px -1px;
+    mask-image: radial-gradient(ellipse 75% 100% at 0% 0%, #000 0%, transparent 75%); }
+  .photo { position: absolute; top: 0; right: 0; width: 520px; height: 630px;
+    background: url("og-photo.jpg") center 30% / cover no-repeat;
+    mask-image: linear-gradient(to right, transparent 0%, #000 38%); }
+  .content { position: absolute; left: 88px; top: 0; bottom: 0; width: 680px; display: flex; flex-direction: column; justify-content: center; }
+  h1 { font-family: "Red Hat Display", sans-serif; font-weight: 800; font-size: 76px; line-height: 0.98; letter-spacing: -0.03em; color: var(--text-heading); }
+  h1 span { color: var(--accent-2); }
+  .role .sep { color: var(--text-meta); margin: 0 .15em; }
+  .role { margin-top: 22px; font-size: 32px; font-weight: 500; letter-spacing: -0.01em; color: var(--accent); }
+  .desc { margin-top: 16px; font-size: 22px; line-height: 1.45; max-width: 560px; text-wrap: balance; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="grid"></div>
+    <div class="photo" role="img" aria-label="Portrait"></div>
+    <div class="content">
+      <h1>Zé Inácio<br />Castelo Branco<span>.</span></h1>
+      <p class="role">Software Engineer <span class="sep">·</span> Freelancer</p>
+      <p class="desc">Freelance web developer turning ideas into fast, well&#8209;built websites and smart solutions that just work.</p>
+    </div>
+  </div>
+</body>
+</html>
